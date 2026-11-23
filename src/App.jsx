@@ -3,6 +3,7 @@ import logo from './assets/images/logo.png';
 
 function App() {
   //const unusedVariable = 10; for lint error
+  // add comments to test skipping workflow
   return (
     <>
       <header>
